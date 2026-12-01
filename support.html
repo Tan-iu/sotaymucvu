@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hỗ trợ – Sổ tay Mục vụ</title>
-<meta name="description" content="Hỗ trợ và câu hỏi thường gặp về ứng dụng Sổ tay Mục vụ.">
+<title>Hỗ trợ – Sổ lễ</title>
+<meta name="description" content="Hỗ trợ và câu hỏi thường gặp về ứng dụng Sổ lễ.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,8 +13,8 @@
   <header>
     <img src="icon.png" alt="">
     <div>
-      <div class="name">Sổ tay Mục vụ</div>
-      <div class="tag">Sổ lễ, lịch phụng vụ, Lời Chúa</div>
+      <div class="name">Sổ lễ</div>
+      <div class="tag">Ý lễ, lịch phụng vụ, Lời Chúa</div>
     </div>
   </header>
 
@@ -31,20 +31,39 @@
 
   <details>
     <summary>Dữ liệu của tôi được lưu ở đâu?</summary>
-    <p>Chỉ trên iPhone, iPad của bạn. App không cần tài khoản và không gửi dữ liệu lên máy chủ nào.
-      Nếu bật Sao lưu iCloud, dữ liệu của app nằm trong bản sao lưu của chính bạn.</p>
+    <p>Mặc định chỉ trên iPhone, iPad của bạn: app không cần tài khoản. Nếu bạn đăng nhập tài khoản Emmaus,
+      sổ lễ, công việc, ghi chú còn được lưu trên máy chủ của Emmaus để đồng bộ với bản web. Nếu bạn kết nối
+      Google Drive, sổ lễ được ghi thêm vào một Google Sheet trong Drive của bạn. Nếu bật Sao lưu iCloud,
+      dữ liệu của app nằm trong bản sao lưu của chính bạn. Chi tiết ở trang <a href="privacy.html">Quyền riêng tư</a>.</p>
   </details>
 
   <details>
     <summary>Đổi máy mới thì làm sao giữ được sổ lễ?</summary>
-    <p>Trên máy cũ, vào <strong>Thêm → Cài đặt → Sao lưu</strong> để xuất tệp sao lưu (JSON) rồi gửi sang máy mới
+    <p>Nếu đã đăng nhập tài khoản Emmaus, chỉ cần đăng nhập trên máy mới là sổ tay được tải về.
+      Nếu không, trên máy cũ vào <strong>Thêm → Cài đặt → Sao lưu</strong> để xuất tệp sao lưu (JSON) rồi gửi sang máy mới
       qua AirDrop, Tệp hoặc email. Trên máy mới, mở <strong>Thêm → Cài đặt → Khôi phục từ tệp</strong> và chọn tệp đó.
       Khôi phục bản sao lưu iCloud của cả máy cũng mang theo dữ liệu của app.</p>
   </details>
 
   <details>
+    <summary>Đồng bộ với bản web Emmaus thế nào?</summary>
+    <p>Tạo tài khoản trên web Emmaus (<a href="https://giesu.pages.dev/">giesu.pages.dev</a>); app chỉ có đăng nhập.
+      Trong app, vào <strong>Thêm → Cài đặt → Đăng nhập tài khoản Emmaus</strong> và dùng cùng email, mật khẩu.
+      Sổ lễ, công việc, ghi chú đồng bộ hai chiều; đang mở web thì tải lại trang để thấy thay đổi từ iPhone.
+      Quên mật khẩu hay muốn xóa tài khoản, xin làm trên web Emmaus.</p>
+  </details>
+
+  <details>
+    <summary>Google Sheet sổ lễ hằng tuần hoạt động thế nào?</summary>
+    <p>Vào <strong>Thêm → Cài đặt → Google Sheet hằng tuần → Kết nối Google Drive</strong>. App tạo tệp
+      "Sổ lễ" trong Drive của bạn. Mỗi tuần, lần đầu mở app sau Chúa Nhật, app ghi lại tab "Sổ lễ"
+      và thêm một tab cho tuần vừa qua; bấm <strong>Cập nhật ngay</strong> để ghi lúc khác. Sửa tay trong tab "Sổ lễ"
+      sẽ bị ghi đè. App chỉ truy cập được tệp do chính app tạo. Ngắt kết nối thì app ngừng cập nhật, tệp vẫn còn trong Drive.</p>
+  </details>
+
+  <details>
     <summary>Vì sao tôi không nhận được thông báo nhắc giờ lễ?</summary>
-    <p>Kiểm tra <strong>Cài đặt iPhone → Thông báo → Sổ tay Mục vụ</strong> đã bật, rồi vào
+    <p>Kiểm tra <strong>Cài đặt iPhone → Thông báo → Sổ lễ</strong> đã bật, rồi vào
       <strong>Thêm → Cài đặt</strong> trong app để bật nhắc giờ lễ, giờ kinh và chọn giờ.</p>
   </details>
 
@@ -63,12 +82,13 @@
 
   <details>
     <summary>Có xuất sổ lễ ra Excel được không?</summary>
-    <p>Có. Trong Sổ lễ hoặc Báo cáo, chọn xuất CSV; tệp mở được bằng Numbers, Excel hoặc Google Trang tính.</p>
+    <p>Có. Trong Sổ lễ hoặc Báo cáo, chọn xuất CSV; tệp mở được bằng Numbers, Excel hoặc Google Trang tính.
+      Muốn bảng tự cập nhật mỗi tuần thì dùng Google Sheet sổ lễ hằng tuần (câu hỏi ở trên).</p>
   </details>
 
   <details>
     <summary>Thêm tiện ích lên màn hình chính thế nào?</summary>
-    <p>Chạm và giữ màn hình chính, bấm <strong>Sửa → Thêm tiện ích</strong>, tìm "Sổ tay Mục vụ" và chọn
+    <p>Chạm và giữ màn hình chính, bấm <strong>Sửa → Thêm tiện ích</strong>, tìm "Sổ lễ" và chọn
       tiện ích "Phụng vụ hôm nay".</p>
   </details>
 

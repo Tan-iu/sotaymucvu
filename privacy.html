@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chính sách quyền riêng tư – Sổ tay Mục vụ</title>
-<meta name="description" content="Chính sách quyền riêng tư của ứng dụng Sổ tay Mục vụ trên iPhone và iPad.">
+<title>Chính sách quyền riêng tư – Sổ lễ</title>
+<meta name="description" content="Chính sách quyền riêng tư của ứng dụng Sổ lễ trên iPhone và iPad.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,62 +13,139 @@
   <header>
     <img src="icon.png" alt="">
     <div>
-      <div class="name">Sổ tay Mục vụ</div>
-      <div class="tag">Sổ lễ, lịch phụng vụ, Lời Chúa</div>
+      <div class="name">Sổ lễ</div>
+      <div class="tag">Ý lễ, lịch phụng vụ, Lời Chúa</div>
     </div>
   </header>
 
   <h1>Chính sách quyền riêng tư</h1>
-  <p class="meta">Có hiệu lực từ ngày 28/11/2026</p>
+  <p class="meta">Có hiệu lực từ ngày 01/12/2026 (thay cho bản ngày 28/11/2026)</p>
 
   <div class="card">
-    <strong>Tóm tắt:</strong> Sổ tay Mục vụ không thu thập, không gửi đi và không bán bất kỳ dữ liệu nào của bạn.
-    Mọi thứ bạn ghi trong app chỉ nằm trên iPhone, iPad của bạn. App không có quảng cáo, không theo dõi,
-    không dùng công cụ phân tích và không cần tài khoản.
+    <strong>Tóm tắt:</strong> Mặc định, app Sổ lễ không cần tài khoản và mọi thứ bạn ghi chỉ nằm trên
+    iPhone, iPad của bạn. Chỉ khi bạn tự bật, dữ liệu mới rời khỏi máy qua hai tính năng không bắt buộc:
+    <ul>
+      <li><strong>Tài khoản Emmaus</strong>: đồng bộ sổ lễ, công việc, ghi chú với bản web Emmaus (giesu.pages.dev).</li>
+      <li><strong>Google Drive</strong>: app tạo một Google Sheet sổ lễ trong Drive của chính bạn và cập nhật mỗi tuần.</li>
+    </ul>
+    App không có quảng cáo, không theo dõi, không dùng công cụ phân tích và không bán dữ liệu của bạn.
   </div>
 
   <h2>1. Dữ liệu bạn nhập</h2>
   <p>Ý lễ, lễ bổng, công việc, giờ kinh, ghi chú và cài đặt được lưu trong bộ nhớ riêng của app trên thiết bị.
-    Nhà phát triển không có máy chủ nhận những dữ liệu này và không thể xem chúng.</p>
+    Khi bạn không đăng nhập tài khoản Emmaus và không kết nối Google Drive, dữ liệu này không rời khỏi máy
+    (trừ tệp bạn tự xuất, xem mục 9) và nhà phát triển không thể xem.</p>
   <p>Nếu bạn bật Sao lưu iCloud cho iPhone, iPad, dữ liệu của app nằm trong bản sao lưu của chính bạn,
     do Apple quản lý theo <a href="https://www.apple.com/legal/privacy/vn/">chính sách quyền riêng tư của Apple</a>.</p>
 
-  <h2>2. Dữ liệu app không thu thập</h2>
+  <h2>2. Tài khoản Emmaus và đồng bộ (không bắt buộc)</h2>
+  <p>Bạn có thể đăng nhập bằng tài khoản của bản web Emmaus (<a href="https://giesu.pages.dev/">giesu.pages.dev</a>)
+    để dùng chung sổ tay giữa iPhone, iPad và máy tính. Tài khoản được tạo, xác minh email, đặt lại mật khẩu
+    và xóa trên web Emmaus; trong app chỉ có đăng nhập, đổi mật khẩu và đăng xuất.</p>
+  <p>Khi đã đăng nhập, app gửi tới máy chủ của Emmaus (chạy trên dịch vụ Supabase):</p>
   <ul>
-    <li>Không thu thập tên, email, số điện thoại hay danh bạ.</li>
-    <li>Không dùng vị trí, ảnh, micrô hay camera.</li>
-    <li>Không có mã quảng cáo, không theo dõi bạn qua các app hay trang web khác.</li>
-    <li>Không gửi số liệu sử dụng hay báo cáo lỗi về cho nhà phát triển.</li>
+    <li><strong>Email và mật khẩu</strong> lúc đăng nhập, để dịch vụ xác thực của Emmaus kiểm tra.
+      App không lưu mật khẩu; trên máy chỉ giữ phiên đăng nhập, cất trong Keychain của thiết bị.</li>
+    <li><strong>Nội dung sổ tay</strong>: ý lễ (ý chỉ, người xin lễ, lễ bổng, ngày giờ, trạng thái, ghi chú),
+      công việc, ghi chú, và hai cài đặt lịch phụng vụ (mừng lễ Thăng Thiên, lễ Mình Máu Thánh Chúa vào Chúa Nhật).</li>
+  </ul>
+  <p>Sổ tay của mỗi tài khoản được lưu thành một bản riêng, cùng chỗ với dữ liệu bạn ghi trên bản web.
+    Máy chủ chỉ cho tài khoản đã đăng nhập đọc và ghi sổ của chính mình (Row Level Security).
+    Dữ liệu này chỉ dùng để đồng bộ sổ tay giữa các thiết bị của bạn, không dùng cho quảng cáo hay phân tích.</p>
+  <p>Đăng xuất: app xóa phiên đăng nhập và bản sổ tay của tài khoản đó trên máy. Dữ liệu trên máy chủ vẫn còn,
+    để bạn đăng nhập lại trên máy này hoặc dùng trên web.</p>
+
+  <h2>3. Google Sheet sổ lễ trong Google Drive (không bắt buộc)</h2>
+  <p>Trong Cài đặt → Google Sheet hằng tuần, nếu bạn bấm "Kết nối Google Drive" và cho phép trên trang đăng nhập
+    của Google, app tạo tệp <strong>"Sổ lễ"</strong> trong Google Drive của bạn. Sau đó, mỗi tuần
+    (lần đầu mở app sau Chúa Nhật) hoặc khi bạn bấm "Cập nhật ngay", app ghi lại tab "Sổ lễ" và thêm một tab
+    cho tuần vừa qua.</p>
+  <p>App chỉ xin ba quyền của Google:</p>
+  <ul>
+    <li><strong>drive.file</strong>: chỉ tạo và sửa được tệp do chính app tạo. App không xem, không đọc
+      và không sửa được bất kỳ tệp nào khác trong Drive của bạn.</li>
+    <li><strong>openid</strong> và <strong>email</strong>: biết địa chỉ email Google bạn đang dùng, để hiện
+      "Tài khoản Google: …" trong Cài đặt. Email này chỉ lưu trên thiết bị.</li>
+  </ul>
+  <p>Dữ liệu app ghi vào Google Sheet là sổ lễ: ý chỉ, người xin lễ, ngày nhận, ngày dự kiến, giờ, ngày đã dâng,
+    lễ bổng, trạng thái, ghi chú, và phần tổng kết của tuần. Công việc và ghi chú không được ghi vào Google Sheet.
+    Từ tệp đó, app chỉ đọc tên các tab để biết chỗ ghi.</p>
+  <p>App kết nối thẳng từ thiết bị của bạn tới Google, không qua máy chủ nào của nhà phát triển. Nhà phát triển
+    không nhận được email Google, quyền truy cập hay nội dung Google Sheet của bạn. Quyền truy cập lâu dài
+    (refresh token) được cất trong Keychain của thiết bị; mã truy cập ngắn hạn chỉ nằm trong bộ nhớ khi app chạy.</p>
+  <p>Ngắt kết nối: trong Cài đặt, bấm "Ngắt kết nối Google Drive". App báo Google thu hồi quyền và xóa quyền đó
+    khỏi thiết bị. Tệp Google Sheet đã tạo vẫn còn trong Drive của bạn; bạn có thể xóa tệp đó trong Google Drive.
+    Bạn cũng có thể thu hồi quyền của app bất cứ lúc nào tại
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    Tệp trong Drive do Google lưu giữ theo <a href="https://policies.google.com/privacy?hl=vi">chính sách quyền riêng tư của Google</a>.</p>
+
+  <h2>4. Tuân thủ Chính sách dữ liệu người dùng của Google API</h2>
+  <p>Việc app Sổ lễ sử dụng và chuyển sang bất kỳ ứng dụng nào khác thông tin nhận được từ Google API
+    sẽ tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Chính sách dữ liệu
+    người dùng của dịch vụ Google API</a> (Google API Services User Data Policy), bao gồm các yêu cầu về
+    Sử dụng giới hạn (Limited Use). Cụ thể:</p>
+  <ul>
+    <li>Dữ liệu Google chỉ được dùng để tạo, cập nhật Google Sheet sổ lễ và hiện email Google bạn đang kết nối.</li>
+    <li>Không chuyển dữ liệu Google cho bất kỳ bên nào khác: dữ liệu chỉ đi giữa thiết bị của bạn và Google.</li>
+    <li>Không dùng dữ liệu Google cho quảng cáo, kể cả quảng cáo nhắm theo người dùng hay quảng cáo lại.</li>
+    <li>Không người nào đọc dữ liệu Google của bạn, kể cả nhà phát triển.</li>
+    <li>Không bán dữ liệu Google, và không dùng nó để phát triển, cải thiện hay huấn luyện mô hình AI hoặc học máy.</li>
+  </ul>
+  <p lang="en"><em>The Sổ lễ app's use and transfer to any other app of information received from Google APIs
+    will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+    User Data Policy</a>, including the Limited Use requirements.</em></p>
+
+  <h2>5. Những điều app không làm</h2>
+  <ul>
+    <li>Không bán, không cho thuê, không trao đổi dữ liệu của bạn.</li>
+    <li>Không có quảng cáo, không có mã quảng cáo, không theo dõi bạn qua các app hay trang web khác.</li>
+    <li>Không dùng công cụ phân tích, không gửi số liệu sử dụng hay báo cáo lỗi về cho nhà phát triển.</li>
+    <li>Không dùng vị trí, ảnh, micrô, camera hay danh bạ.</li>
+    <li>Ngoài những gì nêu ở mục 2 và 3, app không thu thập dữ liệu cá nhân nào khác.</li>
   </ul>
 
-  <h2>3. Thông báo nhắc giờ</h2>
+  <h2>6. Bảo mật</h2>
+  <p>Mọi kết nối tới Emmaus và Google đều được mã hóa (HTTPS). Phiên đăng nhập Emmaus và quyền Google
+    được cất trong Keychain, chỉ dùng được trên chính thiết bị đó.</p>
+
+  <h2>7. Thông báo nhắc giờ</h2>
   <p>Nếu bạn cho phép, app đặt lời nhắc giờ lễ, giờ kinh và công việc ngay trên thiết bị.
+    Khi đã kết nối Google Drive, app đặt thêm lời nhắc 8:00 sáng thứ Hai để bạn mở app cập nhật Google Sheet.
     Các lời nhắc này không đi qua máy chủ nào. Bạn có thể tắt bất cứ lúc nào trong Cài đặt của iPhone.</p>
 
-  <h2>4. Tiện ích màn hình chính</h2>
+  <h2>8. Tiện ích màn hình chính</h2>
   <p>Tiện ích "Phụng vụ hôm nay" đọc ngày phụng vụ và giờ lễ kế tiếp từ app qua vùng dữ liệu chung
     trên chính thiết bị. Dữ liệu không rời khỏi máy.</p>
 
-  <h2>5. Xuất và chia sẻ tệp</h2>
+  <h2>9. Xuất và chia sẻ tệp</h2>
   <p>Khi bạn chủ động xuất tệp sao lưu (JSON) hoặc bảng tính (CSV), tệp được tạo trên máy
     và chỉ được gửi tới nơi bạn chọn trong bảng chia sẻ của iOS (ví dụ Tệp, Mail, AirDrop).
     Sau đó, việc lưu giữ tệp do ứng dụng hoặc dịch vụ bạn chọn đảm nhận.</p>
 
-  <h2>6. Nội dung đi kèm ứng dụng</h2>
+  <h2>10. Nội dung đi kèm ứng dụng</h2>
   <p>Kinh Thánh, hạnh các thánh và lịch Giáo phận Thái Bình được đóng gói sẵn trong app,
-    nên đọc được cả khi không có mạng. App không tải nội dung từ máy chủ nào.</p>
+    nên đọc được cả khi không có mạng. App không tải những nội dung này từ máy chủ nào.</p>
 
-  <h2>7. Xóa dữ liệu</h2>
-  <p>Bạn có thể xóa sổ trong Cài đặt của app, hoặc gỡ app khỏi thiết bị để xóa toàn bộ dữ liệu của app.</p>
+  <h2>11. Lưu giữ và xóa dữ liệu</h2>
+  <ul>
+    <li><strong>Trên thiết bị</strong>: dữ liệu còn cho tới khi bạn xóa. Bạn có thể xóa sổ trong Cài đặt của app
+      (Xóa nội dung sổ tay), hoặc gỡ app để xóa toàn bộ dữ liệu của app trên máy.</li>
+    <li><strong>Tài khoản Emmaus</strong>: sổ tay được giữ trên máy chủ cho tới khi bạn xóa. Khi đang đăng nhập,
+      "Xóa nội dung sổ tay" xóa mọi ý lễ, công việc, ghi chú của tài khoản trên mọi thiết bị và trên máy chủ.
+      Để xóa hẳn tài khoản, hãy làm trên web Emmaus (<a href="https://giesu.pages.dev/">giesu.pages.dev</a>);
+      nếu cần giúp, xin gửi email theo địa chỉ ở mục 14.</li>
+    <li><strong>Google Drive</strong>: ngắt kết nối để thu hồi quyền và xóa quyền đó khỏi máy; xóa tệp
+      "Sổ lễ" trong Google Drive nếu bạn không cần nữa.</li>
+  </ul>
 
-  <h2>8. Trẻ em</h2>
-  <p>App dành cho linh mục và người làm mục vụ, không nhắm tới trẻ em, và không thu thập dữ liệu của bất kỳ ai.</p>
+  <h2>12. Trẻ em</h2>
+  <p>App dành cho linh mục và người làm mục vụ, không nhắm tới trẻ em, và không cố ý thu thập dữ liệu của trẻ em.</p>
 
-  <h2>9. Thay đổi chính sách</h2>
-  <p>Nếu sau này app có thêm tính năng cần dữ liệu (ví dụ tài khoản và đồng bộ giữa nhiều máy),
-    chính sách này sẽ được cập nhật trước khi tính năng đó ra mắt, kèm ngày hiệu lực mới.</p>
+  <h2>13. Thay đổi chính sách</h2>
+  <p>Khi app thay đổi cách xử lý dữ liệu, chính sách này sẽ được cập nhật trước khi thay đổi đó ra mắt,
+    kèm ngày hiệu lực mới. Bản ngày 01/12/2026 thêm hai tính năng không bắt buộc ở mục 2 và 3.</p>
 
-  <h2>10. Liên hệ</h2>
+  <h2>14. Liên hệ</h2>
   <p>Mọi câu hỏi về quyền riêng tư, xin gửi email tới
     <a href="mailto:truongduytanepu@gmail.com">truongduytanepu@gmail.com</a>.</p>
 
